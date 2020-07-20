@@ -12,15 +12,8 @@ Utilisation : ver, exemple : `ver`
 Description : Permet d'afficher les crédits
 
 Utilisation : about, exemple : `about`
-### Commande 'test'
-Description : Une commande de test
 
-Utilisation : test, exemple : `test`
-### Commande 'home'
-Description : Permet d'afficher le message d'accueil
-
-Utilisation : home, exemple : `home`
-### Commandes 'clear' et 'cl'
+### Commandes 'clear' et 'cls'
 Description : Permet d'effacer la console
 
-Utilisation :  cl, exemple : `cl` | ou bien clear, exemple : `clear`
+Utilisation :  cls, exemple : `cls` | ou bien clear, exemple : `clear`
