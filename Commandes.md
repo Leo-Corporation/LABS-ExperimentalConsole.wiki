@@ -17,3 +17,23 @@ Utilisation : about, exemple : `about`
 Description : Permet d'effacer la console
 
 Utilisation :  cls, exemple : `cls` | ou bien clear, exemple : `clear`
+
+### Commande 'repo'
+Description : Permet d'aller sur le dépôt GitHub
+
+Utilisation :  repo, exemple : `repo`
+
+### Commande 'logo'
+Description : Permet d'afficher le logo
+
+Utilisation :  logo, exemple : `logo`
+
+### Commande 'beep'
+Description : Beep
+
+Utilisation :  beep, exemple : `beep`
+
+### Commande 'usage'
+Description : Permet d'afficher l'aide concernant l'utilisation des commandes
+
+Utilisation :  usage, exemple : `usage`
