@@ -37,3 +37,7 @@ Usage:  beep, example: `beep`
 Description: Shows help about the usage of commands
 
 Usage:  usage, example: `usage`
+### 'sum'
+Description: Allows you to do the sum of numbers
+
+Usage:  sum, example: `sum`
