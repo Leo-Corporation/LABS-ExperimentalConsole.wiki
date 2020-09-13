@@ -6,4 +6,4 @@ Thanks to this project, the [FileCounter](https://github.com/Leo-Corporation/Fil
 This project's main goal is to test different features that can be integrated in future software and/or products.
 
 ## Commands
-The commands and their usage are in the [Commands](https://github.com/Leo-Corporation/LABS-ExperimentalConsole/wiki/Commandes) page of the wiki.
+The commands and their usage are in the [Commands](https://github.com/Leo-Corporation/LABS-ExperimentalConsole/wiki/Commands) page of the wiki.
